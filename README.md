@@ -38,7 +38,7 @@
 <h2 align="center">Contato:</h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/rafael-s-fe/" target="_blank">
+  <a href="https://www.linkedin.com/in/rafaelsfront/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height=35/>
   </a>
   <a href="https://wa.me/71988327708" target="_blank">
