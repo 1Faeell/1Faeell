@@ -1,56 +1,53 @@
-<h1 align="center">Olá, eu sou o Rafael 👋</h1>
+# 👋 Me chamo Rafael!
 
-<!-- Sobre mim -->
-<p align="center">
-  Sempre fui interessado por tecnologia e estou trilhando meu caminho como desenvolvedor Front-end.<br>
-  Meu objetivo é crescer junto com um time que valorize o aprendizado contínuo e a troca de conhecimento.<br>
-  Estou em constante evolução para me tornar um profissional completo e inovador na área.
-</p>
-
-<p align="center">Acesse meu Portfólio: https://1faeell.github.io./portfolio/</p>
-
-<!-- Habilidades & Ferramentas -->
-<div align="center">
-<!--   <h2 align="center">🚀 Habilidades & Ferramentas</h2> -->
-  <!-- Habilidades -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="70" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="70" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="70" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="70" alt="Bootstrap" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  
-  
-  <!-- Ferramentas -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="70" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="70" alt="VS Code" />
-
-</div>
-
-<br />
-
-<!-- Estatísticas -->
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=1Faeell&theme=transparent&bg_color=000&border_color=ffffff&show_icons=true&icon_color=AAFF00&title_color=ff00ff&text_color=FFF" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1Faeell&layout=compact&bg_color=000&border_color=ffffff&title_color=ff00ff&text_color=FFF" />
-</div>
-
-
-<!-- Contato -->
-<h2 align="center">Contato:</h2>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/rafaelsfront/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height=35/>
-  </a>
-  <a href="https://wa.me/71988327708" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height=35/>
-  </a>
-  <a href="mailto:faelsoaresm@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" height=35/>
-  </a>
-</div>
+Sou um **desenvolvedor Front-end** curioso por natureza e interessado em criar experiências reais com código.
+Gosto de ver as coisas tomando forma na tela desde o primeiro `div` até o último toque no estilo.
+Ultimamente tenho mergulhado fundo em **React e Tailwind CSS**, buscando sempre deixar meus projetos mais fluidos, bonitos e bem estruturados, visando também a performance.
 
 ---
 
-<div align="center">
-  ✨ Sempre aprendendo e evoluindo, um código de cada vez! ✨
-</div>
+### 🚀 Tecnologias que tenho usado e estudado:
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge\&logo=git\&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
+
+---
+
+### 💬 Um pouco sobre mim:
+
+* 🌎 Eu me chamo Rafael Soares Mota, tenho 20 anos e me considero uma pessoa curiosa, estou sempre em busca de aprender mais, por isso tô sempre estudando e testando coisas novas.
+* ⚙️ Gosto de entender o "porquê" e como funciona .
+* 🚀 Estou em busca da minha **primeira oportunidade profissional como dev Front-end**.
+
+---
+
+### 🧠 No momento estou focado em:
+
+* Dominar **React Hooks** e o fluxo de estados.
+* Consumir **APIs** e lidar com dados em tempo real.
+* Aprimorar **boas práticas com Git e GitHub**.
+* Criar interfaces com **Tailwind CSS** e um toque pessoal de estilo.
+
+---
+
+### 🌤️ Alguns dos meus projetos recentes:
+
+* **[App de Previsão do Tempo](https://1faeell.github.io/previsao-do-tempo)** → feito com React + OpenWeather API, mostrando clima atual e previsão dos próximos 5 dias.
+* **[Conversor de Moedas](https://1faeell.github.io/conversor-de-moedas)** → projeto em HTML, CSS e JS com atualização de taxas em tempo real.
+* ...
+
+*(Mais projetos estão a caminho, cada um com uma nova ideia e aprendizado.)*
+
+---
+
+### 📫 Onde me encontrar:
+
+* 📧 **Email: [faelsoaresm@gmail.com](mailto:faelsoaresm@gmail.com)**
+* 💼 **LinkedIn:** [linkedin.com/in/rafaelsfront](https://linkedin.com/in/rafaelsfront)
+* 🐙 **GitHub:** [github.com/1faeell](https://github.com/1faeell)
+
+---
+
+⭐ Se curtir algum projeto, deixa uma estrela!
+Isso ajuda demais e me motiva a continuar evoluindo 💪
+
+> *“Aprender é fácil quando você se interessa no que está criando.”*
