@@ -4,6 +4,8 @@ Sou um **desenvolvedor Front-end** curioso por natureza e interessado em criar e
 Gosto de ver as coisas tomando forma na tela desde o primeiro `div` até o último toque no estilo.
 Ultimamente tenho mergulhado fundo em **React e Tailwind CSS**, buscando sempre deixar meus projetos mais fluidos, bonitos e bem estruturados, visando também a performance.
 
+[Acessar Portfólio](https://1faeell.github.io/portfolio)
+
 ---
 
 ### 🚀 Tecnologias que tenho usado e estudado:
@@ -27,17 +29,6 @@ Ultimamente tenho mergulhado fundo em **React e Tailwind CSS**, buscando sempre 
 * Aprimorar **boas práticas com Git e GitHub**.
 * Criar interfaces com **Tailwind CSS** e um toque pessoal de estilo.
 
----
-
-### 🌤️ Alguns dos meus projetos recentes:
-
-* **[App de Previsão do Tempo](https://1faeell.github.io/previsao-do-tempo)** → feito com React + OpenWeather API, mostrando clima atual e previsão dos próximos 5 dias.
-* **[Conversor de Moedas](https://1faeell.github.io/conversor-de-moedas)** → projeto em HTML, CSS e JS com atualização de taxas em tempo real.
-* ...
-
-*(Mais projetos estão a caminho, cada um com uma nova ideia e aprendizado.)*
-
----
 
 ### 📫 Onde me encontrar:
 
