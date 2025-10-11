@@ -16,19 +16,11 @@ Ultimamente tenho mergulhado fundo em **React e Tailwind CSS**, buscando sempre 
 
 ### 💬 Um pouco sobre mim:
 
-* 🌎 Eu me chamo Rafael Soares Mota, tenho 20 anos e me considero uma pessoa curiosa, estou sempre em busca de aprender mais, por isso tô sempre estudando e testando coisas novas.
+🌎 Eu me chamo Rafael Soares Mota, tenho 20 anos e me considero uma pessoa curiosa, estou sempre em busca de aprender mais, por isso tô sempre estudando e testando coisas novas.
 * ⚙️ Gosto de entender o "porquê" e como funciona .
 * 🚀 Estou em busca da minha **primeira oportunidade profissional como dev Front-end**.
 
 ---
-
-### 🧠 No momento estou focado em:
-
-* Dominar **React Hooks** e o fluxo de estados.
-* Consumir **APIs** e lidar com dados em tempo real.
-* Aprimorar **boas práticas com Git e GitHub**.
-* Criar interfaces com **Tailwind CSS** e um toque pessoal de estilo.
-
 
 ### 📫 Onde me encontrar:
 
