@@ -24,9 +24,11 @@ Ultimamente tenho mergulhado fundo em **React e Tailwind CSS**, buscando sempre 
 
 ### 📫 Onde me encontrar:
 
-* 📧 **Email: [faelsoaresm@gmail.com](mailto:faelsoaresm@gmail.com)**
-* 💼 **LinkedIn:** [linkedin.com/in/rafaelsfront](https://linkedin.com/in/rafaelsfront)
-* 🐙 **GitHub:** [github.com/1faeell](https://github.com/1faeell)
+
+* 💼 **LinkedIn:** [Meu LinkedIn](https://linkedin.com/in/rafaelsfront)
+* 🐙 **GitHub:** [Meu Github](https://github.com/1faeell)
+* 📧 **Email:** [Enviar e-mail](mailto:faelsoaresm@gmail.com)
+* 📱 **Whatsapp:** [Enviar Mensagem](wa.me/71988327708)
 
 ---
 
