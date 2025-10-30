@@ -4,7 +4,7 @@ Sou um **desenvolvedor Front-end** curioso por natureza e interessado em criar e
 Gosto de ver as coisas tomando forma na tela desde o primeiro `div` até o último toque no estilo.
 Ultimamente tenho mergulhado fundo em **React e Tailwind CSS**, buscando sempre deixar meus projetos mais fluidos, bonitos e bem estruturados, visando também a performance.
 
-[Acessar Portfólio](https://1faeell.github.io/portfolio)
+[Acessar Portfólio](https://1faeell.github.io/portfolio-fael)
 
 ---
 
