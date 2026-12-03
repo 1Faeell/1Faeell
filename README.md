@@ -1,38 +1,35 @@
-# 👋 Me chamo Rafael!
+# Me chamo Rafael Rafael 👋
 
-Sou um **desenvolvedor Front-end** curioso por natureza e interessado em criar experiências reais com código.
-Gosto de ver as coisas tomando forma na tela desde o primeiro `div` até o último toque no estilo.
-Ultimamente tenho mergulhado fundo em **React e Tailwind CSS**, buscando sempre deixar meus projetos mais fluidos, bonitos e bem estruturados, visando também a performance.
 
-[Acessar Portfólio](https://1faeell.github.io/portfolio-fael)
+
+## Minha trajetória na tecnologia
+
+Minha jornada na tecnologia começou pelo desenvolvimento Front-end, quando passei a estudar HTML, CSS e outras tecnologias voltadas à construção de interfaces e aplicações web.
+
+Com o tempo, meus interesses mudaram e comecei a direcionar meus estudos para a cibersegurança, especialmente Hacking Ético, Pentest e Bug Bounty.
+
+Hoje, busco compreender não apenas como os sistemas funcionam, mas também como se comunicam, como gerenciam autenticação e quais vulnerabilidades podem surgir em suas aplicações e serviços.
+
+O desenvolvimento web continua fazendo parte da minha trajetória. Ainda tenho familiaridade com HTML, CSS e JavaScript. Acredito que essa base também poderá contribuir para meus estudos futuros em segurança de aplicações web.
+
+Gosto de entender o que estou fazendo, por que estou fazendo e o que os resultados realmente significam.
+
+
+
+## Estudos atuais
+
+- Redes e protocolos: TCP/IP, DNS, HTTP/HTTPS e SMB.
+- Linux, Kali Linux, Debian e Ubuntu.
+- Reconhecimento, varredura e enumeração de serviços.
+- Fundamentos de autenticação e análise de segurança.
+- Pentest e fundamentos de Bug Bounty.
+
+
+
+## Contato
+
+- **LinkedIn:** [rafaelsfront](https://linkedin.com/in/rafaelsfront)
 
 ---
 
-### 🚀 Tecnologias que tenho usado e estudado:
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge\&logo=git\&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
-
----
-
-### 💬 Um pouco sobre mim:
-
-🌎 Eu me chamo Rafael Soares Mota, tenho 20 anos e me considero uma pessoa curiosa, estou sempre em busca de aprender mais, por isso tô sempre estudando e testando coisas novas.
-* ⚙️ Gosto de entender o "porquê" e como funciona .
-* 🚀 Estou em busca da minha **primeira oportunidade profissional como dev Front-end**.
-
----
-
-### 📫 Onde me encontrar:
-
-
-* 💼 **LinkedIn:** [Meu LinkedIn](https://linkedin.com/in/rafaelsfront)
-* 🐙 **GitHub:** [Meu Github](https://github.com/1faeell)
-* 📧 **Email:** [Enviar e-mail](mailto:faelsoaresm@gmail.com)
-* 📱 **Whatsapp:** [Enviar Mensagem](wa.me/71988327708)
-
----
-
-⭐ Se curtir algum projeto, deixa uma estrela!
-Isso ajuda demais e me motiva a continuar evoluindo 💪
-
-> *“Aprender é fácil quando você se interessa no que está criando.”*
+*Um passo de cada vez, entendendo o processo e documentando a evolução.*
